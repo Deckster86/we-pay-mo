@@ -1,0 +1,6 @@
+{
+  "name": "Sell My Motor",
+  "description": "Premium South African vehicle listing portal and smart AI-powered valuation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
