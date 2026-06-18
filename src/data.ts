@@ -20,7 +20,7 @@ export const SOUTH_AFRICAN_DATA = {
     "Gauteng": ["Johannesburg", "Pretoria", "Midrand", "Sandton", "Soweto", "Centurion", "Kempton Park", "Randburg", "Roodepoort"],
     "Western Cape": ["Cape Town", "Stellenbosch", "George", "Knysna", "Somerset West", "Paarl", "Mossel Bay", "Bellville", "Milnerton"],
     "KwaZulu-Natal": ["Durban", "Pietermaritzburg", "Umhlanga", "Kloof", "Ballito", "Richards Bay", "Margate", "Newcastle"],
-    "Eastern Cape": ["Gqeberha (Port Elizabeth)", "East London", "Karlega (Uitenhage)", "Makhanda (Grahamstown)", "Mthatha", "Jeffreys Bay"],
+    "Eastern Cape": ["Gqeberha (Port Elizabeth)", "East London", "Kariega (Uitenhage)", "Makhanda (Grahamstown)", "Mthatha", "Jeffreys Bay"],
     "Free State": ["Bloemfontein", "Welkom", "Sasolburg", "Bethlehem", "Kroonstad", "Ficksburg"],
     "Limpopo": ["Polokwane", "Tzaneen", "Makhado (Louis Trichardt)", "Phalaborwa", "Bela-Bela", "Thohoyandou"],
     "Mpumalanga": ["Mbombela (Nelspruit)", "eMalahleni (Witbank)", "Secunda", "Middelburg", "Ermelo", "White River"],
@@ -40,7 +40,7 @@ export const SOUTH_AFRICAN_DATA = {
 
   makesByType: {
     "Car": ["Toyota", "Volkswagen", "BMW", "Mercedes-Benz", "Audi", "Hyundai", "Suzuki", "Renault", "Kia", "Honda"],
-    "SUV": ["Toyota", "Ford", "Volkswagen", "Hyundai", "BMW", "Kia", "Havall", "Chery", "Mazda", "Land Rover"],
+    "SUV": ["Toyota", "Ford", "Volkswagen", "Hyundai", "BMW", "Kia", "Haval", "Chery", "Mazda", "Land Rover"],
     "Bakkie / LDV": ["Toyota", "Ford", "Isuzu", "Nissan", "Volkswagen", "Mahindra", "GWM", "Mitsubishi", "Hyundai"],
     "Hatchback": ["Volkswagen", "Suzuki", "Hyundai", "Toyota", "Renault", "Ford", "Kia", "BMW", "Audi"],
     "Sedan": ["Toyota", "BMW", "Mercedes-Benz", "Audi", "Volkswagen", "Honda", "Hyundai", "Mazda"],
@@ -60,7 +60,7 @@ export const SOUTH_AFRICAN_DATA = {
     "Hyundai": ["i20", "Grand i10", "Venue", "Tucson", "Creta", "Atos", "Kona", "H-1 Van"],
     "Kia": ["Picanto", "Rio", "Sonet", "Seltos", "Sportage", "Sorento", "K2700"],
     "Audi": ["A3 Sportback", "A4 Sedan", "Q3", "Q5", "A1", "S3", "Q2", "A5 Coupé"],
-    "Havall": ["Jolion", "H6", "H6 GT"],
+    "Haval": ["Jolion", "H6", "H6 GT"],
     "Chery": ["Tiggo 4 Pro", "Tiggo 7 Pro", "Tiggo 8 Pro"],
     "Renault": ["Kwid", "Kiger", "Triber", "Clio", "Duster", "Sandero"],
     "BMW Motorrad": ["R1250 GS", "F850 GS", "G310 GS", "S1000 RR"],

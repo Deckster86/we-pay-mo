@@ -374,7 +374,7 @@ export default function ValuationDashboard({ onAutoFillListing }: ValuationDashb
 
                 {/* Mid market point */}
                 <div className="bg-gradient-to-tr from-[#1a1310] to-[#2d1b10] rounded-2xl p-4 border border-[#f97316]/30 text-center relative max-w-xs mx-auto w-full">
-                  <span className="text-[10px] text-[#f97316] block font-mono font-black tracking-widest uppercase mb-1">RECOMENTED PRICE</span>
+                  <span className="text-[10px] text-[#f97316] block font-mono font-black tracking-widest uppercase mb-1">RECOMMENDED PRICE</span>
                   <strong className="text-2xl font-heading font-black text-white">
                     R {valuationMidpoint.toLocaleString("en-ZA")}
                   </strong>
